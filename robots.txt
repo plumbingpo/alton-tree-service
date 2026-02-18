@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://altontreeguys.com/sitemap.xml
